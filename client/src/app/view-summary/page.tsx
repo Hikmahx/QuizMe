@@ -143,7 +143,7 @@ export default function ViewSummaryPage() {
     if (summaryError) {
       return (
         <div className='flex flex-col gap-4 p-6 bg-red-500/10 border border-red-400/30 rounded-2xl'>
-          <p className='text-red-300 text-sm leading-relaxed'>
+          <p className='text-red-500 dark:text-red-300 text-sm leading-relaxed'>
             <strong className='text-app-text'>Something went wrong.</strong>{' '}
             {summaryError}
           </p>
@@ -185,8 +185,8 @@ export default function ViewSummaryPage() {
   const leftContent = (
     <div className='flex flex-col h-full gap-8'>
       <div>
-        <span className='inline-flex items-center gap-2 bg-purple-500/15 border border-purple-500/30 rounded-full px-4 py-1.5 text-sm text-purple-400 font-medium mb-6'>
-          <span className='w-1.5 h-1.5 rounded-full bg-purple-500' />
+        <span className='inline-flex items-center gap-2 bg-purple-500/25 dark:bg-purple-500/15 border border-purple-600/40 dark:border-purple-500/30 rounded-full px-4 py-1.5 text-sm text-purple-800 dark:text-purple-400 font-medium mb-6'>
+          <span className='w-1.5 h-1.5 rounded-full bg-purple-700 dark:bg-purple-500' />
           {isDocByDoc
             ? 'Doc-by-doc'
             : isCombined

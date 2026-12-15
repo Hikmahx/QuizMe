@@ -121,7 +121,7 @@ export default function FileDropzone() {
                     marginTop: '2px',
                   }}
                 />
-                <p className='text-red-300 text-sm leading-relaxed flex-1'>
+                <p className='text-red-500 dark:text-red-300 text-sm leading-relaxed flex-1'>
                   <strong className='text-app-text'>{err.name}</strong>{' '}
                   {err.error}
                 </p>
